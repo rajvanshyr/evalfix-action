@@ -5,7 +5,7 @@ from pathlib import Path
 from typing import Any
 
 import errors
-from comment import GitHubCommentClient, MARKER, Report, render_report
+from comment import MARKER, GitHubCommentClient, Report, render_report
 from compare import compare_runs
 from evalfix_adapter import (
     CaseResult,
@@ -13,7 +13,6 @@ from evalfix_adapter import (
     RunResult,
     ScoreSummary,
 )
-
 
 SNAPSHOTS = Path(__file__).parent / "snapshots"
 

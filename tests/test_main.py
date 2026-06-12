@@ -8,7 +8,6 @@ from baseline import BaselineExecution
 from evalfix_adapter import CliExecution
 from main import Config, DefaultDependencies, _publish, execute, load_config
 
-
 RUN_PASS = json.dumps(
     {
         "total": 2,

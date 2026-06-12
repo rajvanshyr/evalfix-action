@@ -4,7 +4,6 @@ from unittest.mock import patch
 
 from evalfix_adapter import invoke_fix, invoke_run, parse_fix_output, parse_run_output
 
-
 FIXTURES = Path(__file__).parent / "fixtures"
 
 
